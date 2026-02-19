@@ -1,0 +1,92 @@
+/* Modern Gradient Background */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: #ffffff;
+}
+
+/* Main Container */
+#root {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 3rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Logo Styling */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1) rotate(5deg);
+  filter: drop-shadow(0 0 25px #ff9a9e);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 25px #00f2fe);
+}
+
+/* Smooth Spinning Animation */
+@keyframes logo-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 15s linear;
+  }
+}
+
+/* Card Design */
+.card {
+  padding: 2em;
+  margin: 1.5rem 0;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #2b2a3d, #3a3950);
+  box-shadow: 8px 8px 20px #1a1926,
+              -8px -8px 20px #444361;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Button Styling (Optional Enhancement) */
+button {
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+  background: linear-gradient(90deg, #00f2fe, #4facfe);
+  color: white;
+}
+
+/* Subtle Text Styling */
+.read-the-docs {
+  color: #dcdcdc;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
